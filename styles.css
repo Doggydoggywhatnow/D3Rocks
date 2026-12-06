@@ -25,3 +25,9 @@ blockquote footer::before{content:"— "}
 section>.src{margin-top:4px}
 footer.site{text-align:center;color:#888;padding:30px 20px;border-top:1px solid #333}
 @media(max-width:600px){.hero h1{font-size:1.9rem}.logo{display:inline-flex;align-items:center;gap:12px;font-size:2rem}}
+.quotes{margin-top:40px;text-align:left}
+.quotes blockquote{padding:28px 32px;border-color:var(--amber);border-left-width:6px;background:linear-gradient(135deg,rgba(255,179,0,.12),var(--gray) 60%)}
+.quotes blockquote p{font-size:1.6rem;line-height:1.4;font-weight:600}
+.quotes blockquote footer{font-size:1.05rem;margin-top:14px}
+.quotes .src{text-align:center}
+@media(max-width:600px){.quotes blockquote{padding:20px}.quotes blockquote p{font-size:1.25rem}}

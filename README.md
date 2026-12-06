@@ -2,10 +2,10 @@
   <img src="logo.svg" alt="D3 Rocks logo" width="120">
 </p>
 
-<h1 align="center">D3 Rocks</h1>
+<h1 align="center">D<sub>3</sub> Rocks</h1>
 
 <p align="center">
-  <strong>Vitamin D3 is better than you think.</strong><br>
+  <strong>Vitamin D<sub>3</sub> is better than you think.</strong><br>
 </p>
 
 <p align="center">

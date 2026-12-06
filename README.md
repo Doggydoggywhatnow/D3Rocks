@@ -6,7 +6,6 @@
 
 <p align="center">
   <strong>Vitamin D3 is better than you think.</strong><br>
-  A tiny static site. No JavaScript. No tracking.
 </p>
 
 <p align="center">

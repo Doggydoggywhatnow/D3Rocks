@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="D3.rocks logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="D3 Rocks logo">
   <rect width="128" height="128" rx="28" fill="#1a1a1a"/>
   <g stroke="#ffb300" stroke-width="6" stroke-linecap="round">
     <path d="M64 12v14M64 102v14M12 64h14M102 64h14M27 27l10 10M91 91l10 10M101 27L91 37M37 91l-10 10"/>

@@ -31,3 +31,6 @@ footer.site{text-align:center;color:#888;padding:30px 20px;border-top:1px solid 
 .quotes blockquote footer{font-size:1.05rem;margin-top:14px}
 .quotes .src{text-align:center}
 @media(max-width:600px){.quotes blockquote{padding:20px}.quotes blockquote p{font-size:1.25rem}}
+.proof{text-align:center;margin-top:28px}
+.btn{display:inline-block;background:var(--amber);color:var(--black);font-weight:700;padding:12px 24px;border-radius:10px;transition:background .3s}
+.btn:hover{background:var(--amber-dark);text-decoration:none}

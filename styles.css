@@ -6,7 +6,8 @@ a{color:var(--amber);text-decoration:none}
 a:hover{text-decoration:underline}
 .container{max-width:800px;margin:0 auto;padding:0 20px}
 header{background:linear-gradient(180deg,rgba(255,179,0,.15),transparent);padding:20px;border-bottom:2px solid var(--amber)}
-.logo{font-size:2.5rem;font-weight:bold;color:var(--amber);text-shadow:0 0 20px rgba(255,179,0,.5)}
+.logo{display:inline-flex;align-items:center;gap:12px;font-size:2.5rem;font-weight:bold;color:var(--amber);text-shadow:0 0 20px rgba(255,179,0,.5)}
+.logo:hover{text-decoration:none}
 .logo span{color:var(--off-white)}
 .hero{padding:70px 0 40px;text-align:center}
 .hero h1{font-size:2.6rem;line-height:1.2}
@@ -23,4 +24,4 @@ blockquote footer::before{content:"— "}
 .src{font-size:.9rem;color:#999}
 section>.src{margin-top:4px}
 footer.site{text-align:center;color:#888;padding:30px 20px;border-top:1px solid #333}
-@media(max-width:600px){.hero h1{font-size:1.9rem}.logo{font-size:2rem}}
+@media(max-width:600px){.hero h1{font-size:1.9rem}.logo{display:inline-flex;align-items:center;gap:12px;font-size:2rem}}

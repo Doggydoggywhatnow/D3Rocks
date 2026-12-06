@@ -1,4 +1,8 @@
-<h1 align="center">☀️ D3.rocks</h1>
+<p align="center">
+  <img src="logo.svg" alt="D3.rocks logo" width="120">
+</p>
+
+<h1 align="center">D3.rocks</h1>
 
 <p align="center">
   <strong>Vitamin D3 is better than you think.</strong><br>
@@ -25,6 +29,7 @@ and what deficiency does to bones and muscles. The design is inspired by [mpv.ro
 | --- | --- |
 | `index.html` | The page |
 | `styles.css` | All styling |
+| `logo.svg`, `favicon.svg` | Logo and tab icon |
 
 ## Run locally
 

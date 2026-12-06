@@ -1,36 +1,34 @@
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--amber:#ffb300;--amber-dark:#e69500;--off-white:#f5f5f5;--black:#1a1a1a;--gray:#2c2c2c;--muted:#ccc}
-html{font-size:125%;background:rgba(255,179,0,.12)}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,sans-serif;background:var(--black);color:var(--off-white);line-height:1.6;min-height:100vh}
+:root{--amber:#ffb300;--amber-dark:#e69500;--off-white:#f5f5f5;--black:#1a1a1a;--gray:#2c2c2c;--muted:#e0e0e0;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+html{font-size:140%;background:rgba(255,179,0,.12)}
+body,button,input{font-family:var(--font)}
+body{background:var(--black);color:var(--off-white);line-height:1.7;min-height:100vh}
 a{color:var(--amber);text-decoration:none}
 a:hover{text-decoration:underline}
 .container{max-width:900px;margin:0 auto;padding:0 20px}
 header{background:linear-gradient(180deg,rgba(255,179,0,.15),transparent);padding:20px;border-bottom:2px solid var(--amber)}
-.logo{display:inline-flex;align-items:center;gap:12px;font-size:2.5rem;font-weight:bold;color:var(--amber);text-shadow:0 0 20px rgba(255,179,0,.5)}
+.logo{display:inline-flex;align-items:center;gap:12px;font-size:2.2rem;font-weight:bold;color:var(--amber);text-shadow:0 0 20px rgba(255,179,0,.5)}
 .logo:hover{text-decoration:none}
 .logo span{color:var(--off-white)}
-.hero{padding:70px 0 40px;text-align:center}
-.hero h1{font-size:2.6rem;line-height:1.2}
-.hl{color:var(--amber);font-size:1.4em}
-.sub{font-size:1.5rem;color:var(--muted);opacity:.6;margin-top:12px}
-section{margin-bottom:48px}
-h2{font-size:1.5rem;margin-bottom:16px;padding-left:12px;border-left:4px solid var(--amber)}
-blockquote{background:var(--gray);border:2px solid #5c4410;border-radius:8px;padding:20px 24px;margin-bottom:16px;box-shadow:0 5px 20px rgba(0,0,0,.4)}
-blockquote p{font-size:1.25rem}
-blockquote footer{margin-top:10px;color:var(--amber);font-weight:600}
-blockquote footer::before{content:"— "}
-.card{background:var(--gray);border:2px solid #5c4410;border-radius:8px;padding:20px 24px;box-shadow:0 5px 20px rgba(0,0,0,.4)}
-.card p+p{margin-top:12px}
-.src{font-size:.9rem;color:#999}
-section>.src{margin-top:4px}
-footer.site{text-align:center;color:#888;padding:30px 20px;border-top:1px solid #333}
-@media(max-width:600px){.hero h1{font-size:1.9rem}.logo{display:inline-flex;align-items:center;gap:12px;font-size:2rem}}
-.quotes{margin-top:40px;text-align:left}
-.quotes blockquote{padding:28px 32px;border-color:var(--amber);border-left-width:6px;background:linear-gradient(135deg,rgba(255,179,0,.12),var(--gray) 60%)}
-.quotes blockquote p{font-size:1.6rem;line-height:1.4;font-weight:600}
-.quotes blockquote footer{font-size:1.05rem;margin-top:14px}
+.hero{padding:60px 0 40px;text-align:center}
+.hero h1{font-size:2.4rem;line-height:1.25}
+.hl{color:var(--amber);font-size:1.3em}
+.sub{font-size:1.6rem;color:var(--muted);margin-top:12px}
+
+/* quotes: no boxes, centered, airy */
+.quotes{margin-top:48px}
+.quotes blockquote{margin:0 auto 48px;max-width:760px;text-align:center}
+.quotes blockquote p{font-size:1.8rem;line-height:1.7;font-weight:500;letter-spacing:.01em}
+.quotes blockquote footer{margin-top:14px;font-size:1.2rem;font-weight:400;color:var(--off-white);text-align:center}
 .quotes .src{text-align:center}
-@media(max-width:600px){.quotes blockquote{padding:20px}.quotes blockquote p{font-size:1.25rem}}
 .proof{text-align:center;margin-top:28px}
 .btn{display:inline-block;background:var(--amber);color:var(--black);font-weight:700;padding:12px 24px;border-radius:10px;transition:background .3s}
 .btn:hover{background:var(--amber-dark);text-decoration:none}
+
+section{margin-bottom:48px}
+h2{font-size:1.7rem;margin-bottom:16px;padding-left:12px;border-left:4px solid var(--amber)}
+.card{background:var(--gray);border:2px solid #5c4410;border-radius:8px;padding:22px 26px;box-shadow:0 5px 20px rgba(0,0,0,.4);font-size:1.15rem}
+.card p+p{margin-top:12px}
+.src{font-size:1rem;color:var(--muted)}
+footer.site{text-align:center;color:var(--muted);font-size:1.05rem;padding:30px 20px;border-top:1px solid #444}
+@media(max-width:600px){html{font-size:115%}.hero h1{font-size:2rem}.quotes blockquote p{font-size:1.5rem}}

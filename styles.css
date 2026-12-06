@@ -26,7 +26,7 @@ header{background:linear-gradient(180deg,rgba(255,179,0,.15),transparent);paddin
 .btn:hover{background:var(--amber-dark);text-decoration:none}
 
 section{margin-bottom:48px}
-h2{font-size:1.7rem;margin-bottom:16px;padding-left:12px;border-left:4px solid var(--amber)}
+h2{font-size:1.7rem;margin-bottom:16px}
 .card{background:var(--gray);border:2px solid #5c4410;border-radius:8px;padding:22px 26px;box-shadow:0 5px 20px rgba(0,0,0,.4);font-size:1.15rem}
 .card p+p{margin-top:12px}
 .src{font-size:1rem;color:var(--muted)}
